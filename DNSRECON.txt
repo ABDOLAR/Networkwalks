@@ -1,0 +1,24 @@
+dnsrecon -d networkwalks.com 
+2026-12-05T17:34:20.012647-0500 INFO Starting enumeration for domain: networkwalks.com
+2026-12-05T17:34:20.014710-0500 INFO std: Performing General Enumeration against: networkwalks.com...
+2026-12-05T17:34:20.848271-0500 ERROR No answer for DNSSEC query for networkwalks.com
+2026-12-05T17:34:21.541461-0500 INFO     SOA ns6135.hostgator.com 50.87.144.87
+2026-12-05T17:34:22.373420-0500 INFO     NS ns6135.hostgator.com 50.87.144.87
+2026-12-05T17:34:22.975672-0500 INFO     Bind Version for 50.87.144.87 "9.16.50-RH"
+2026-12-05T17:34:22.976684-0500 INFO     NS ns6136.hostgator.com 192.232.216.131
+2026-12-05T17:34:23.516585-0500 INFO     Bind Version for 192.232.216.131 "9.16.50-RH"
+2026-12-05T17:34:24.972382-0500 INFO     MX mail.networkwalks.com 192.232.216.135
+2026-12-05T17:34:25.718490-0500 INFO     A networkwalks.com 192.232.216.135
+2026-12-05T17:34:26.885828-0500 INFO     TXT networkwalks.com google-site-verification=rr04eRmqHoWY3XemnizDNVK4q75X-Ij-mjgEeg-UsYI
+2026-12-05T17:34:26.887229-0500 INFO     TXT networkwalks.com v=spf1 +a +mx +ip4:50.87.144.87 +include:websitewelcome.com ~all
+2026-12-05T17:34:27.638720-0500 INFO Enumerating SRV Records
+2026-12-05T17:34:32.772815-0500 INFO     SRV _autodiscover._tcp.networkwalks.com cpanelemaildiscovery.cpanel.net 184.94.203.15 443
+2026-12-05T17:34:32.773606-0500 INFO     SRV _autodiscover._tcp.networkwalks.com cpanelemaildiscovery.cpanel.net 184.94.204.15 443
+2026-12-05T17:34:32.776110-0500 INFO     SRV _autodiscover._tcp.networkwalks.com cpanelemaildiscovery.cpanel.net 184.94.204.9 443
+2026-12-05T17:34:32.776798-0500 INFO     SRV _autodiscover._tcp.networkwalks.com cpanelemaildiscovery.cpanel.net 184.94.204.14 443
+2026-12-05T17:34:32.777402-0500 INFO     SRV _autodiscover._tcp.networkwalks.com cpanelemaildiscovery.cpanel.net 184.94.204.11 443
+2026-12-05T17:34:32.779227-0500 INFO     SRV _autodiscover._tcp.networkwalks.com cpanelemaildiscovery.cpanel.net 184.94.203.9 443
+2026-12-05T17:34:32.779910-0500 INFO     SRV _autodiscover._tcp.networkwalks.com cpanelemaildiscovery.cpanel.net 184.94.203.14 443
+2026-12-05T17:34:32.781785-0500 INFO     SRV _autodiscover._tcp.networkwalks.com cpanelemaildiscovery.cpanel.net 184.94.203.11 443
+2026-12-05T17:34:32.790994-0500 INFO 8 Records Found
+2026-12-05T17:34:32.791993-0500 INFO Completed enumeration for domain: networkwalks.com
